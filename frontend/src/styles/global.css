@@ -1,0 +1,9 @@
+/* src/styles/global.css */
+/* PURPOSE: reset, base fonts, colours as CSS variables. */
+/*
+   STEPS:
+   1. Box-sizing and margin reset.
+   2. Define colour variables (background, text, accent, partner colour).
+   3. Base font and body background.
+   4. Keep component-specific styling beside each component, not here.
+*/
